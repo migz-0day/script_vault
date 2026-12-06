@@ -1,9 +1,10 @@
 ## script_vault
-
+![NOTE]
+please note developerTools folder was  changed to devTools 
 **A collection of useful scripts,tools and automation utilities.**
 
 - The scripts are written in bash and python and currently they a total to 6. python(4),bash(2)
-- visit [CHANGELOG.md](https://github.com/migz-0day/script_vault/blob/master/changelog.md) to see what's new.
+- visit [CHANGELOG.md](changelog.md) to see what's new.
 
 ## Languages
 
@@ -17,7 +18,7 @@
 | [create_project.sh](devTools/createProject/create_project.sh) |     | same as create_project.py                                                                                               |
 | [git_to.py](devTools/gitAutomation/autoGit/git_to.py)         |     | automates git commit and push                                                                                           |
 | [system.sh](systemAdmin/system.sh)                            |     | gives information about your linux distro including user,hostname,cpu information and disk usage                        |
-| [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.                                                                                   | [add_script.py](./add_script.py)
+| [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.|                                                                                  | [add_script.py](./add_script.py)||add scripts for you by and you provide the name and file path |
 
 ###
 
@@ -109,7 +110,7 @@ this is same as method 2 but you do it once you just use the automation file tha
 so according to the name you used like `addscript` you just use that as the command to run the file the you have to answer the questions such as the path of the file you want to automate.   
 Below is just an example of what happens when add_acript.py is runned  
 
-[add_script_example](./assets/add_script.png)
+![add_script_example](./assets/add_script.png)
     
 
 ## contributing

@@ -5,6 +5,10 @@ __pycache__/
 .ruff_cache/
 .venv/
 env/
+
 .DS_Store
 *.log
-security.yara
+tests.yml
+me.md
+*.yar
+test.go
