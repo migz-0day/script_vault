@@ -1,6 +1,6 @@
 #!/bin/bash
 """
-v 1.1.0
+v 1.2.0
 update checker and file extension supported 
 """
 
@@ -74,7 +74,7 @@ if FILE_EXT in support:
 
     if FILE_EXT in ["ts","tsx"]:
         lang=True
-        choice = input("do you want to use vite(vanilla) ts or just continue Y/N :").lower().strip()
+        choice = input("[?]do you want to use vite(vanilla) ts or just continue Y/N :").lower().strip()
         print("[*]installing typescript depende....")
         if choice == "y":
            run_cmd("npm create vite@latest . -- -- template vite")
