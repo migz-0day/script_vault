@@ -2,14 +2,14 @@
 This project welcomes scripts,bug fixes,documentation improvements,tests and ideas.
 The goal is to build useful and reliable scripts that people can learn from and use.
 ## Tables of contents
-* ![ways to contribute](https://github.com/migz-0day/script_vault/blob/master/CONTRIBUTING.md#ways-to-contribute)
-* ![Before starting](https://github.com/migz-0day/script_vault/blob/master/CONTRIBUTING.md#before-you-start)
-* ![Development workflow](CONTRIBUTING.md#development-workflow)
+* ![ways to contribute](CONTRIBUTING.md#ways-to-contribute)
+* ![Before starting](CONTRIBUTING.md#before-you-start)
+* ![Development workflow](#development-workflow)
 * ![Adding new script](CONTRIBUTING.md#adding-a-new-script)
 * ![script requirements](CONTRIBUTING.md#script-requirements)
 * ![Commit message](CONTRIBUTING.md#commit-message)
-* ![Pull requests](CONTRIBUTING.md#pull-requests)
-* ![Code of conduct](CONTRIBUTING.md#code-of-conduct)
+* ![Pull requests](#pull-requests)
+* ![Code of conduct](#code-of-conduct)
 
 ## ways to contribute
 you can contribute by:
@@ -30,6 +30,7 @@ you can contribute by:
    ```bash
     git clone https://github.com/migz-0day/script_vault.git
     cd script_vault
+    python install -r requirements-dev.txt
  ```
 3.create a branch
   ```bash
@@ -83,7 +84,7 @@ Examples
   * Add:look up utility
   * Fix ...py path handling
   * Improve ..script documentation   
-    (add,fix,hotfix,refactor,chore,docs)
+    (add/feat,fix,hotfix,refactor,chore,docs)
 # pull requests
 Before opening pull requests   
 * Ensure your script is in the correct directory.
