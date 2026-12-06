@@ -21,5 +21,10 @@ jobs:
 
       - name: Validate YARA syntax and scan repo
         run: |
-          echo "Running YARA against repository..."
-          yara -r -s security.yar .
+          echo "Running safety.yarc against repository..."
+          yara -C -r safety.yarc .
+
+      - name : sec checks
+      - run : |
+          echo "Running sec.yarc on repo"
+          sec -C -r sec.yarc .
