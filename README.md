@@ -101,6 +101,7 @@ this is same as method 2 but you do it once you just use the automation file tha
    notepad \$PROFILE
    ```
 2. Add the following function (replace the path with the actual location of `add_script.py` on your machine): its on the script_vault directory.Also the addscript name can be changed to whatever you want.      
+[add_scrypt.py](add_script.py)
    ```powershell
    function addscript {
        python "C:\(\add_script.\)py" @args
@@ -133,7 +134,7 @@ You can contribute by:
  3. include a clear description and usage instruction.  
  4. document dependencies and supported platforms.  
  5. Test your script and remove secrets or personal information.  
- 6. View [CONTRIBUTING.md](CONTRIBUTING.md) for more details.
+ 6. View [CONTRIBUTING](CONTRIBUTING.md) for more details.
 
 ## security
 
@@ -149,7 +150,7 @@ each script should include enough information for others to understand and use i
 **should state:**
 
 - purpose
-- requirements and dependencies
+- requirements and dependencies if any
 - supported operating system
 - usage and examples
 - configuration

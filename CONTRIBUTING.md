@@ -20,34 +20,34 @@ you can contribute by:
   * Reporting bugs or suggesting new features or scripts.
 
 ## Before you start
-1.check whether a similar script already exists(if it uses a different language from what you used its acceptable)  
-2.Read the documentation for the script and category you want to work on.  
-3.Check existing issues for related bugs or feature requests.  
-4.For large changes,open an issue firs to discuss your proposal.  
+1. check whether a similar script already exists(if it uses a different language from what you used its acceptable)  
+2. Read the documentation for the script and category you want to work on.  
+3. Check existing issues for related bugs or feature requests.  
+4. For large changes,open an issue firs to discuss your proposal.  
 ## Development workflow
-1.Fork the repo.  
-2.clone your fork:
-   ```bash
+1. Fork the repo.  
+2. clone your fork:
+```bash
     git clone https://github.com/migz-0day/script_vault.git
     cd script_vault
     python install -r requirements-dev.txt
- ```
-3.create a branch
-  ```bash
-   git switch -c add-your-script
 ```
-4.Add or improve script.  
-5.Test your changes locally.  
-6.Commit your changes:  
+3. create a branch
+ ```bash
+   git switch -c add-your-script
+ ```
+4. Add or improve script.  
+5. Test your changes locally.  
+6. Commit your changes:  
 ```bash
   git add .
   git commit -m "add: your script" 
 ```
-7.push your brunch
+7. push your brunch
  ```bash
   git push -u origin add your script
 ```
-8.Open a pull request against the original script_forge repository.
+8. Open a pull request against the original script_forge repository.
 ## Adding a new script
 Place you script in appropriate category.  
 example: 
@@ -91,7 +91,7 @@ Before opening pull requests
 * verify document matches actual script.
 * Remove temporary files and how you tested it
     
-Thankyou for taking your time to contribute!
+Thanks for taking your time to contribute!
 ## code of conduct
 All contributors are expected to participate respectfully 
 
