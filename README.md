@@ -1,6 +1,6 @@
+![NOTE]          
+please note developerTools folder was  changed to devTools          
 ## script_vault
-![NOTE]
-please note developerTools folder was  changed to devTools 
 **A collection of useful scripts,tools and automation utilities.**
 
 - The scripts are written in bash and python and currently they a total to 6. python(4),bash(2)
@@ -18,7 +18,9 @@ please note developerTools folder was  changed to devTools
 | [create_project.sh](devTools/createProject/create_project.sh) |     | same as create_project.py                                                                                               |
 | [git_to.py](devTools/gitAutomation/autoGit/git_to.py)         |     | automates git commit and push                                                                                           |
 | [system.sh](systemAdmin/system.sh)                            |     | gives information about your linux distro including user,hostname,cpu information and disk usage                        |
-| [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.|                                                                                  | [add_script.py](./add_script.py)||add scripts for you by and you provide the name and file path |
+| [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.|        
+| [add_script.py](./add_script.py)|          |add scripts for you by and you provide the name and file path |
+
 
 ###
 
@@ -91,6 +93,7 @@ To be able to run it from any directory without typing full path add the followi
    . \$PROFILE
    ```
 ### method 3
+### add_script.py
 this is same as method 2 but you do it once you just use the automation file that does method 2
 
 1. Open your PowerShell profile:
@@ -153,4 +156,4 @@ each script should include enough information for others to understand and use i
 - safety considerations
 
 ## license
-This project is distributed under the MIT license .See [LICENSE.md](LICENSE) for the applicable terms.
+This project is distributed under the MIT license .See [LICENSE](LICENSE) for the applicable terms.

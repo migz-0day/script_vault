@@ -1,15 +1,15 @@
 ## contributing to script_vault
 This project welcomes scripts,bug fixes,documentation improvements,tests and ideas.
-The goal is to build useful and reliable scripts that people can learn from and use.
+The goal is to build useful and reliable scripts that people can use.
 ## Tables of contents
-* ![ways to contribute](CONTRIBUTING.md#ways-to-contribute)
-* ![Before starting](CONTRIBUTING.md#before-you-start)
-* ![Development workflow](#development-workflow)
-* ![Adding new script](CONTRIBUTING.md#adding-a-new-script)
-* ![script requirements](CONTRIBUTING.md#script-requirements)
-* ![Commit message](CONTRIBUTING.md#commit-message)
-* ![Pull requests](#pull-requests)
-* ![Code of conduct](#code-of-conduct)
+- [ways to contribute](#ways-to-contribute)
+- [Before starting](#before-you-start)
+- [Development workflow](#development-workflow)
+- [Adding new script](#adding-a-new-script)
+- [script requirements](#script-requirements)
+- [Commit message](#commit-message)
+- [Pull requests](#pull-requests)
+- [Code of conduct](#code-of-conduct)
 
 ## ways to contribute
 you can contribute by:
@@ -90,6 +90,8 @@ Before opening pull requests
 * Ensure your script is in the correct directory.
 * verify document matches actual script.
 * Remove temporary files and how you tested it
+    
+Thankyou for taking your time to contribute!
 ## code of conduct
 All contributors are expected to participate respectfully 
 
