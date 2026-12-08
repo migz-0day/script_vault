@@ -21,17 +21,17 @@ check whats new on [changelog](changelog.md)
 
 ```bash
 git clone https://github.com/migz-0day/script_vault.git
-cd script_vault/devTools/create_project
+cd script_vault/devTools/createProject
 ```
 
 2. make it exaecutable
 
 ```bash
-chmod +x create-project.sh
+chmod +x create_project.sh
 ```
 3. Run the script
 ```bash
-./create-project.sh
+./create_project.sh
 ```
 or whatever name you renamed it
 4. to make it accessible globally on your system
@@ -63,7 +63,7 @@ curl.exe -O https://raw.githubusercontent.com/migz-0day/script_vault/master/devT
 If you cloned
 
 ```bash
-python devTools/createProject/create_project.py
+python createProject/create_project.py
 ```
 
 ##
