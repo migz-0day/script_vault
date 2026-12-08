@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 v1.2.0
 adds a gitignore file if doesnt exixts and adds any forgotten sensitive file or folder in gitignore

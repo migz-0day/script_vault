@@ -1,7 +1,7 @@
-#!/bin/bash
+#!/usr/bin/env python3
 """
 v 1.2.0
-update checker and file extension supported 
+rust and vite(vanilla ts)
 """
 
 import os
@@ -13,7 +13,7 @@ import urllib.request
 lang=False
 support=["js","ts","jsx","tsx","jsx","go","py","rs"]
 
-CURRENT_VERSION="1.1.0"
+CURRENT_VERSION="1.2.0"
 
 def updates():
     try:
