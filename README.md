@@ -1,16 +1,14 @@
-![NOTE]          
-please note developerTools folder was  changed to devTools          
+The current script directory is `devTools/`. The repository also contains a legacy `developerTools/` directory.
 ## script_vault
 **A collection of useful scripts,tools and automation utilities.**
 
-- The scripts are written in bash and python and currently they a total to 6. python(4),bash(2)
+- The repository currently includes 6 scripts: 4 Python scripts and 2 Bash scripts.
 - visit [CHANGELOG.md](changelog.md) to see what's new.
 
 ## Languages
 
 - Bash
-- python
-- Go
+- Python
 
 | script file | os  | use   |
 | :--- | :--: | :--- |
@@ -19,12 +17,10 @@ please note developerTools folder was  changed to devTools
 | [git_to.py](devTools/gitAutomation/autoGit/git_to.py)         |     | automates git commit and push                                                                                           |
 | [system.sh](systemAdmin/system.sh)                            |     | gives information about your linux distro including user,hostname,cpu information and disk usage                        |
 | [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.|        
-| [add_script.py](./add_script.py)|          |add scripts for you by and you provide the name and file path |
+| [add_script.py](./add_script.py)|          |adds a script using the name and file path you provide |
 
 
-###
-
-**os shows the os that have been tested and confirmed to work .Currently all the scripts work on linux.View [issues](https://github.com/migz-0day/script_vault/issues/1)**
+**The `os` column lists the operating systems each script has been tested on. The project currently documents Linux support. See [issue #1](https://github.com/migz-0day/script_vault/issues/1) for platform-related notes.**
 
 ## Getting started
 
@@ -46,7 +42,7 @@ git clone https://github.com/migz-0day/script_vault.git
 cd script_vault
 ```
 ## To run
-recommended method is 3   
+Recommended method: method 3.
 ### method 1   
 for python files
 ```bash
@@ -101,7 +97,7 @@ this is same as method 2 but you do it once you just use the automation file tha
    notepad \$PROFILE
    ```
 2. Add the following function (replace the path with the actual location of `add_script.py` on your machine): its on the script_vault directory.Also the addscript name can be changed to whatever you want.      
-[add_scrypt.py](add_script.py)
+[add_script.py](add_script.py)
    ```powershell
    function addscript {
        python "C:\(\add_script.\)py" @args
@@ -112,7 +108,7 @@ this is same as method 2 but you do it once you just use the automation file tha
    ```
 
 so according to the name you used like `addscript` you just use that as the command to run the file the you have to answer the questions such as the path of the file you want to automate.   
-Below is just an example of what happens when add_acript.py is runned  
+Below is just an example of what happens when add_script.py is run  
 
 ![add_script_example](./assets/add_script.png)
     
@@ -138,7 +134,7 @@ You can contribute by:
 
 ## security
 
-scripts in this repo may affect files,systems,networks,or other resources depending on functionality.
+Scripts in this repository may affect files, systems, networks, or other resources depending on their functionality.
 
 - review code before executing it.
 - use security tools on systems you own
