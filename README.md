@@ -1,9 +1,9 @@
 The current script directory is `devTools/`. The repository also contains a legacy `developerTools/` directory.
 ## script_vault
-**A collection of useful scripts,tools and automation utilities.**
+**A collection of useful scripts, tools, and automation utilities.**
 
 - The repository currently includes 6 scripts: 4 Python scripts and 2 Bash scripts.
-- visit [CHANGELOG.md](changelog.md) to see what's new.
+- Visit [the changelog](changelog.md) to see what's new.
 
 ## Languages
 
@@ -113,7 +113,7 @@ This script can create the wrapper functions for you, so you do not have to add 
    . $PROFILE
    ```
 
-so according to the name you used like `addscript` you just use that as the command to run the file the you have to answer the questions such as the path of the file you want to automate.   
+After adding the function, run `addscript` (or the command name you chose). Follow the prompts to provide the script name and file path.   
 Below is just an example of what happens when add_script.py is run  
 
 ![add_script_example](./assets/add_script.png)
