@@ -1,16 +1,14 @@
-![NOTE]          
-please note developerTools folder was  changed to devTools          
+The current script directory is `devTools/`. The repository also contains a legacy `developerTools/` directory.
 ## script_vault
-**A collection of useful scripts,tools and automation utilities.**
+**A collection of useful scripts, tools, and automation utilities.**
 
-- The scripts are written in bash and python and currently they a total to 6. python(4),bash(2)
-- visit [CHANGELOG.md](changelog.md) to see what's new.
+- The repository currently includes 6 scripts: 4 Python scripts and 2 Bash scripts.
+- Visit [the changelog](changelog.md) to see what's new.
 
 ## Languages
 
 - Bash
-- python
-- Go
+- Python
 
 | script file | os  | use   |
 | :--- | :--: | :--- |
@@ -19,12 +17,10 @@ please note developerTools folder was  changed to devTools
 | [git_to.py](devTools/gitAutomation/autoGit/git_to.py)         |     | automates git commit and push                                                                                           |
 | [system.sh](systemAdmin/system.sh)                            |     | gives information about your linux distro including user,hostname,cpu information and disk usage                        |
 | [node_update.py](devTools/vUpdate/node_update.py)             |     | quickly adds or updates node version.|        
-| [add_script.py](./add_script.py)|          |add scripts for you by and you provide the name and file path |
+| [add_script.py](./add_script.py)|          |adds a script using the name and file path you provide |
 
 
-###
-
-**os shows the os that have been tested and confirmed to work .Currently all the scripts work on linux.View [issues](https://github.com/migz-0day/script_vault/issues/1)**
+**The `os` column lists the operating systems each script has been tested on. The project currently documents Linux support. See [issue #1](https://github.com/migz-0day/script_vault/issues/1) for platform-related notes.**
 
 ## Getting started
 
@@ -46,7 +42,7 @@ git clone https://github.com/migz-0day/script_vault.git
 cd script_vault
 ```
 ## To run
-recommended method is 3   
+Recommended method: method 3.
 ### method 1   
 for python files
 ```bash
@@ -62,57 +58,63 @@ bash devTools/createProject/create_project.sh
 bash systemAdmin/system.sh
 ```
 ### method 2
-To be able to run it from any directory without typing full path add the following wrapper functions to your Powershell profile    
-    
+
+To run the Python scripts from any directory without typing their full paths, add wrapper functions to your PowerShell profile.
+
 1. Open your PowerShell profile:
+
    ```powershell
-   notepad \$PROFILE
+   notepad $PROFILE
    ```
-2. Add the following function (replace the path with the actual location of `create_project.py`,`git_to.py`,`node_update.py` on your machine):
-![NOTE] 
- you can change the names `newproject`,`autogit`,`nodeupt` to whatever name you want  
+
+2. Add the functions below. Replace `C:\\path\\to\\script_vault` with the actual path to your cloned repository. You can rename the commands if you prefer.
+
    ```powershell
    function newproject {
-       python "C:\(\path\to\file\create_project.\)py" @args
+       python "C:\\path\\to\\script_vault\\devTools\\createProject\\create_project.py" @args
+   }
+
+   function autogit {
+       python "C:\\path\\to\\script_vault\\devTools\\gitAutomation\\autoGit\\git_to.py" @args
+   }
+
+   function nodeupt {
+       python "C:\\path\\to\\script_vault\\devTools\\vUpdate\\node_update.py" @args
    }
    ```
 
-   ```powershell
-   function outogit {
-       python "C:\( devTools/gitAutomation/autoGit/git_to.\)py" @args
-   }
-   ```
-   ```powershell
-   function nodeupt {
-       python "C:\( devTools/vUpdate/node_update.\)py" @args
-   }
-   ```
-   
 3. Save the file and reload your profile:
+
    ```powershell
-   . \$PROFILE
+   . $PROFILE
    ```
-### method 3
-### add_script.py
-this is same as method 2 but you do it once you just use the automation file that does method 2
+
+### method 3: add_script.py
+
+This script can create the wrapper functions for you, so you do not have to add each one manually.
 
 1. Open your PowerShell profile:
+
    ```powershell
-   notepad \$PROFILE
-   ```
-2. Add the following function (replace the path with the actual location of `add_script.py` on your machine): its on the script_vault directory.Also the addscript name can be changed to whatever you want.      
-[add_scrypt.py](add_script.py)
-   ```powershell
-   function addscript {
-       python "C:\(\add_script.\)py" @args
-   }
-3. Save the file and reload your profile:
-   ```powershell
-   . \$PROFILE
+   notepad $PROFILE
    ```
 
-so according to the name you used like `addscript` you just use that as the command to run the file the you have to answer the questions such as the path of the file you want to automate.   
-Below is just an example of what happens when add_acript.py is runned  
+2. Add a function that points to the location of `add_script.py`. Replace the example path with the actual path to your repository:
+
+   ```powershell
+   function addscript {
+       python "C:\\path\\to\\script_vault\\add_script.py" @args
+   }
+   ```
+
+3. Save the file and reload your profile:
+
+   ```powershell
+   . $PROFILE
+   ```
+
+After adding the function, run `addscript` (or the command name you chose). Follow the prompts to provide the script name and file path.   
+Below is just an example of what happens when add_script.py is run  
 
 ![add_script_example](./assets/add_script.png)
     
@@ -138,7 +140,7 @@ You can contribute by:
 
 ## security
 
-scripts in this repo may affect files,systems,networks,or other resources depending on functionality.
+Scripts in this repository may affect files, systems, networks, or other resources depending on their functionality.
 
 - review code before executing it.
 - use security tools on systems you own
