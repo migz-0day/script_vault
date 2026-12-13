@@ -1,4 +1,5 @@
-The current script directory is `devTools/`. The repository also contains a legacy `developerTools/` directory.
+>[!CAUTION]          
+The updated directory is devTools/. The repository also contains a legacy developerTools/ directory.         
 ## script_vault
 **A collection of useful scripts, tools, and automation utilities.**
 
