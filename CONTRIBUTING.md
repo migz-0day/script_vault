@@ -20,17 +20,17 @@ you can contribute by:
   * Reporting bugs or suggesting new features or scripts.
 
 ## Before you start
-1. check whether a similar script already exists(if it uses a different language from what you used its acceptable)  
+1. check whether a similar script already exists(using a different language is acceptable)  
 2. Read the documentation for the script and category you want to work on.  
 3. Check existing issues for related bugs or feature requests.  
-4. For large changes,open an issue firs to discuss your proposal.  
+4. For large changes,open an issue first to discuss your proposal.  
 ## Development workflow
 1. Fork the repo.  
 2. clone your fork:
 ```bash
-    git clone https://github.com/migz-0day/script_vault.git
+    git clone https://github.com/YOUR-USERNAME/script_vault.git
     cd script_vault
-    python install -r requirements-dev.txt
+    python -m pip install -r tests/requirements-dev.txt
 ```
 3. create a branch
  ```bash
@@ -43,13 +43,13 @@ you can contribute by:
   git add .
   git commit -m "add: your script" 
 ```
-7. push your brunch
+7. push your branch
  ```bash
-  git push -u origin add your script
+  git push -u origin add-your-script
 ```
-8. Open a pull request against the original script_forge repository.
+8. Open a pull request against the original script_vault repository.
 ## Adding a new script
-Place you script in appropriate category.  
+Place your script in appropriate category.  
 example: 
 ```text
 scripts/
